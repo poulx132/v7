@@ -1,0 +1,11 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.poulx.tools'
+    compileSdk 34
+    defaultConfig { applicationId 'com.poulx.tools'; minSdk 30; targetSdk 34; versionCode 1; versionName '1.0' }
+}
+dependencies {
+    implementation 'androidx.annotation:annotation:1.7.1'
+    implementation 'dev.rikka.shizuku:api:13.1.5'
+    implementation 'dev.rikka.shizuku:provider:13.1.5'
+}
